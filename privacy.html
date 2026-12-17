@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Privacy policy for Big H, the 1v1 football game. Big H does not collect personal data.">
+<meta name="description" content="Privacy policy for Big H, the 1v1 football game: what the online game stores, how ads by Unity work, children's privacy and how to delete your data.">
 <title>Big H Privacy Policy</title>
 <style>
   :root {
@@ -28,6 +28,7 @@
   h1 { font-size: 30px; line-height: 1.2; margin: 12px 0 4px; }
   .date { color: var(--muted); margin: 0 0 24px; }
   h2 { font-size: 21px; margin: 30px 0 8px; color: var(--accent); }
+  h3 { font-size: 18px; margin: 18px 0 6px; }
   p { margin: 0 0 12px; }
   ul { margin: 0 0 12px; padding-left: 22px; }
   li { margin-bottom: 6px; }
@@ -48,48 +49,164 @@
 <main>
   <a class="logo" href="index.html">BIG H</a>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective date: 2026-11-25</p>
+  <p class="date">Effective date: 2026-12-18</p>
 
   <div class="summary">
-    <p><strong>The short version:</strong> Big H does not collect any personal data. There are no accounts, no ads,
-      no analytics and no tracking. Your game progress is saved only on your device and is never sent to us.</p>
+    <p><strong>The short version:</strong> Big H now has online play and ads. When your phone has internet, the app
+      sends a small game profile to our game server: a random player ID, the name you picked from the game's list, your
+      flag, your character, your age group, your trophies and your match results. It is not linked to your real
+      name, email or phone number. We do not sell it and we do not use it to track you.</p>
+    <p>Ads are shown by Unity Ads, the ad service of Unity Technologies, through Unity LevelPlay, Unity's ad
+      mediation service. They are personalized only if you allow it,
+      and players under 13 only get non-personalized ads. There are no accounts, no analytics of our own and no
+      in-app purchases in this version.
+      Settings &gt; Delete my data deletes your data on your phone and on our server.</p>
   </div>
 
   <h2>Who we are</h2>
-  <p>Big H is an independent game ("we", "us"). This policy covers the Big H app for iPhone, version 1,
-    which plays fully offline. If you have any question about it, write to
+  <p>Big H is made and run by DONY GROUP LIMITED, a company registered in Hong Kong ("we", "us"). Our registered
+    office is RM C20, BLK C, 3/F, EAST SUN IND CENTRE, 16 SHING YIP STREET, KWUN TONG, HONG KONG. Our email is
     <a href="mailto:doniyor@163.com">doniyor@163.com</a>.</p>
-
-  <h2>Information we collect</h2>
-  <p>None. This version of Big H does not connect to the internet or to any server of ours. It does not ask for
-    your email, phone number, contacts, location, photos or any other personal information, and it does not send
-    anything about you or your device to us or to anyone else.</p>
-  <ul>
-    <li><strong>No accounts.</strong> You never sign up or sign in.</li>
-    <li><strong>No ads.</strong> This version shows no advertising and contains no advertising code.</li>
-    <li><strong>No analytics or tracking.</strong> We do not measure how you play, and we do not track you across
-      other apps or websites. The app does not use the advertising identifier.</li>
-    <li><strong>No purchases.</strong> There are no in-app purchases in this version.</li>
-    <li><strong>No third-party code that collects data.</strong> The game is our own code, packed inside the
-      app.</li>
-  </ul>
+  <p>We are responsible for the personal data that the Big H app and our game server handle. In EU and UK data
+    protection law, this makes us the "controller". Unity and Apple are responsible for the data they handle under
+    their own policies (see "Ads by Unity" and "Apple and the App Store").</p>
+  <p>This policy covers the Big H app for iPhone from version 1.1.0, which adds online play and ads. Version 1.0.0
+    played fully offline (see "Changes to this policy" below). If you have any question about it, write to us at the
+    email above.</p>
 
   <h2>What stays on your device</h2>
-  <p>To remember your game, Big H saves a few things in the app's own storage on your device: your progress
-    (coins, unlocked heroes and items, World Tour stars, missions), your settings, the player name and flag you
-    choose, a random player ID that the game makes on your device, and your age group. This information stays on
-    your device. We cannot see it.</p>
-  <p>On the first screen the game asks for your year of birth. It keeps only the age group that year falls in
-    (under 13, 13 to 17, or 18 and over), not the year itself. The age group is used only on your device to set safe
-    defaults (for example, younger players pick a name from a list instead of typing one). It is never sent
-    anywhere.</p>
-  <p>Deleting the app deletes this saved data. Like other app data, it can be part of the backups your device makes
-    (for example iCloud Backup), which Apple handles under its own privacy policy.</p>
+  <p>Big H saves your game in the app's own storage on your device: your progress (coins, heroes and items, World
+    Tour stars, missions), your settings, your player name and flag, your random player ID, your age group, your ad
+    choices, and a short list of your recent online opponents (their public name, flag, character and your results
+    against them).</p>
+  <p>On the first screen the game asks for your year of birth. It keeps only the age group that year falls in (under
+    13, 13 to 17, or 18 and over), never the year itself. The age group sets safe defaults (names, ads and the
+    tracking question, see below). It is also sent to our game server, so the server can protect younger
+    players.</p>
+  <p>Deleting the app, or Settings &gt; Delete my data, removes the saved game from your device. Like other app data,
+    it can be part of the backups your device makes (for example iCloud Backup), which Apple handles under its own
+    privacy policy.</p>
+
+  <h2>What we send to our game server, and why</h2>
+  <p>When your phone has internet, the app connects to our game server (bigh.donygames.com) over an encrypted
+    connection: when the app starts, and when you play online (ONLINE, Quick Match, Challenge a Friend, leaderboards,
+    Country Wars). It sends:</p>
+  <ul>
+    <li><strong>A random player ID:</strong> 16 letters and numbers that the app makes on your phone with a secure
+      random generator. It is not your name, email, phone number or your device's advertising ID.</li>
+    <li><strong>Your player name:</strong> the name you picked in the game (see "Names and what other players
+      see").</li>
+    <li><strong>Your flag:</strong> the country you choose in the game. At first the app takes it from your device's
+      region or language setting. We never use GPS or your precise location.</li>
+    <li><strong>Your character</strong> (hero) <strong>and your age group.</strong></li>
+    <li><strong>Your game stats:</strong> trophies, the number of matches you played, your wins, losses and recent
+      results, and your Country Wars points.</li>
+    <li><strong>Your online matches:</strong> who played (by player ID), the score and result each player reported,
+      and each player's button presses during the match (for example "jump" or "kick" at a certain moment).</li>
+    <li><strong>Technical details:</strong> that you play on iPhone, the game version, and when you were last
+      online.</li>
+  </ul>
+  <p><strong>Why:</strong> only to run the game. We use this data to find you an opponent, play the match, keep your
+    trophies and the leaderboards, check that results are real and stop cheating, and keep younger players safe.</p>
+  <p>On our server this data is linked to your random player ID only. We do not use it to track you, we do not use
+    it for ads, and we never sell it. We do not share it with anyone, except the hosting company that runs the server
+    for us (see "Where your data is stored"), or when the law requires us to. The hosting company may use it only to
+    run the server for us.</p>
+
+  <h2>Names and what other players see</h2>
+  <ul>
+    <li>In the iPhone app you do not type a name. Every player uses a name made by the game, like "TurboYeti42", and
+      can shuffle it for a new one.</li>
+    <li>Other players see your name, flag, character and trophies, in matches and on leaderboards.</li>
+    <li>Players under 13 are always shown to others as "Player" and a number.</li>
+    <li>Names that people typed in the web version of Big H are shown in the iPhone app as "Player" and a
+      number.</li>
+    <li>There is no chat. Players can only send ready-made emotes.</li>
+    <li>Other players' apps may keep your name, flag and character in their list of recent opponents.</li>
+  </ul>
+
+  <h2>Computer opponents</h2>
+  <p>When you tap ONLINE, the game looks for a real player. If nobody is found in about 7 seconds, you play a
+    computer opponent instead. Its name is marked "&middot; CPU". Computer opponents are played by the game, not by
+    people. The server uses your trophies to choose a computer opponent of about your level, and the result counts
+    for your trophies.</p>
+  <p>Quick Match (PLAY) always gives you a computer opponent. When your phone has internet, our server sets up that
+    match too (except your very first match, which stays on your phone), and its result counts for your trophies.</p>
+
+  <h2>Your IP address</h2>
+  <p>Like every internet service, our server sees the IP address of your connection. We use it only for a short time
+    to protect the server: to limit how many connections and requests come from one address (rate limits). We do not
+    use it to find out who you are or where you are.</p>
+  <p>The game server does not write your IP address in its logs. It writes only a short salted hash instead (a
+    one-way code made from the address and a secret value). The secure web server in front of the game server keeps
+    no access log, but its error messages (for example when a connection fails) can contain an IP address. These
+    system logs stay on our server and are deleted automatically over time, oldest first (the system log is
+    limited to 1 GB in total).</p>
+
+  <h2>Ads by Unity</h2>
+  <p>Big H is free thanks to ads. In the iPhone app, ads come from Unity Technologies ("Unity"). Unity LevelPlay,
+    Unity's ad mediation service (run by ironSource, a Unity company), asks for the ads. They come from Unity Ads,
+    Unity's ad network. Unity's software in the app shows the ads and measures them. Unity's Ad Quality software in the app records which ads are shown and
+    how they behave (for example errors, or ads that open the App Store by themselves), so that problem ads can be
+    found and reported; it does not block ads.</p>
+  <ul>
+    <li><strong>When:</strong> a short break ad can come after a finished match. Never during a match, and never after
+      your very first match. Reward videos (for example double coins) play only when you choose to watch one.</li>
+    <li><strong>Before any ad:</strong> the app first asks your age, then shows a card about ads ("Your privacy").
+      Players 13 and older choose "Personalized ads" or "Non-personalized ads" there. No ad is loaded before that.
+      Unity does not show a consent form of its own: the choice you make on this card, together with your answer to
+      Apple's tracking question (see below), is what Big H passes to Unity before every ad it asks for.</li>
+    <li><strong>What Unity receives:</strong> to show ads, measure them and prevent fraud, Unity's software in the app
+      collects data from your device and sends it to Unity, not to us. This includes your IP address, a rough
+      location (for example your country), IDs for your device and for your use of the app, the device type, model,
+      language, screen size and connection type, which ads were shown, watched and tapped, how you use the app and
+      the ads, app performance data (for example how fast the ad software starts) and diagnostic data (for example
+      errors when an ad loads or plays). If you allow tracking (see
+      below), it also receives your device's advertising identifier (IDFA). If you report an ad, Unity receives your
+      report. Unity's own list for its ad software also names purchase history; this version of Big H has no in-app
+      purchases. Unity also uses this data for analytics, as Unity's own Apple privacy survey for its ad software
+      states.</li>
+    <li><strong>Personalized or not:</strong> if you choose "Non-personalized ads" in Big H, the app tells Unity, before
+      every ad it asks for, that you opt out of personalized ads and that your ads must not be based on your
+      behaviour. These ads are not based on your interests, but Unity may still use some data for them, for example
+      to limit how often you see the same ad, to count ads and to stop fraud. If you choose "Personalized ads", Unity
+      may choose ads based on your interests. Big H tells Unity that you agree to personalized ads only if you chose
+      "Personalized ads" and also allowed tracking in Apple's question. Unity gets your advertising identifier only if
+      you allowed tracking.</li>
+    <li><strong>Players under 13:</strong> they always get non-personalized ads, and they cannot change this. Big H
+      tells Unity that their ads must not be based on their behaviour, and never asks them Apple's tracking
+      question. If the game does not know your age group, it does the same.</li>
+    <li><strong>Apple's tracking question (App Tracking Transparency):</strong> once, after a match, iOS asks if Big H
+      may track your activity across other companies' apps and websites. If you say no, Unity does not get the
+      advertising identifier and cannot use it to track you. Unity may still use limited data, such as this app and
+      your rough location, to choose ads. Players under 13 never get this question.</li>
+    <li><strong>Change your choices later:</strong> in the game, Settings &gt; Ad preferences (Personalized or
+      Non-personalized ads); Big H uses your new choice for the next ads it asks for. Apple's tracking answer: any
+      time in your iPhone's Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+  </ul>
+  <p>Unity uses this data under its own privacy policy, which also covers Unity LevelPlay and ironSource:
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy
+    Policy</a>. Unity, not we, receives this ad data. Unity offers app makers reports that can include device
+    identifiers (such as the advertising identifier) for each ad shown; we do not download or use them, and we look
+    only at totals, such as how many ads were shown. Like every company that
+    gets data from Big H, Unity must give it the same or equal protection as this policy describes (see "Where your
+    data is stored").</p>
+
+  <h2>No analytics of our own, no purchases</h2>
+  <ul>
+    <li><strong>No analytics of our own.</strong> Big H's own code does not send usage statistics to us or to an
+      analytics company. Our server keeps only the game data listed above. Unity's ad software collects the data
+      described in "Ads by Unity", and Unity also uses it for analytics.</li>
+    <li><strong>No purchases.</strong> Version 1.1.0 has no in-app purchases. If we add them later, we will update
+      this policy first.</li>
+    <li><strong>No accounts.</strong> You never sign up or sign in, and we never ask for your email, phone number,
+      contacts, photos or real name.</li>
+  </ul>
 
   <h2>Sharing and Photos</h2>
-  <p>If you tap a Share button, the iPhone share sheet opens and you choose where the picture or video goes (for
-    example Messages or Photos). We do not receive it. If you save to Photos, iOS asks for your permission first, and
-    Big H only adds the file you chose to save; it never reads your photos.</p>
+  <p>If you tap a Share button, the iPhone share sheet opens and you choose where the picture, video or text goes
+    (for example Messages or Photos). We do not receive it. If you save to Photos, iOS asks for your permission
+    first, and Big H only adds the file you chose to save; it never reads your photos.</p>
 
   <h2>Apple and the App Store</h2>
   <p>You download Big H from Apple's App Store. Apple may collect information about downloads and app use under its
@@ -97,28 +214,127 @@
     usage information with app developers in your iPhone settings, Apple may give us anonymous reports about how the
     app is running.</p>
 
+  <h2>Where your data is stored</h2>
+  <p>Our game server is a rented server at Vultr, a hosting company, in Miami, Florida, in the United States. Our
+    domain name is managed by Cloudflare, which only points the name to our server; game traffic does not pass
+    through Cloudflare.</p>
+  <p>If you live outside the United States, your game data is sent to the United States and stored there. Data
+    protection laws there may be different from the laws where you live. We use your data only as this policy
+    describes. Unity may process ad data in other countries under its own policies.</p>
+  <p><strong>Companies that get data from Big H:</strong> Vultr (our server host) and Unity Technologies with its
+    company ironSource (ads).
+    Every company that gets data from Big H must give it the same or equal protection as this policy describes and as
+    Apple's App Store rules require. Vultr may use the data on our server only to run the server for us. Unity uses
+    ad data only under its privacy policy and the terms it has with apps that show its ads.</p>
+
+  <h2>How long we keep data</h2>
+  <ul>
+    <li><strong>On your phone:</strong> until you delete the app or use Settings &gt; Delete my data.</li>
+    <li><strong>On our server</strong> (your profile, stats, match results and button presses): until you delete
+      them with Settings &gt; Delete my data or ask us by email. At the moment we do not delete inactive profiles
+      automatically.</li>
+    <li><strong>Country Wars:</strong> the weekly total of each country has no player ID and is kept. Your own points
+      are deleted with your data.</li>
+    <li><strong>Backups:</strong> the server copies its database every night and keeps each copy for 14 days. The
+      hosting company also keeps automatic backups of the whole server and replaces them on a rolling basis. Deleted
+      data disappears from these copies when they are replaced.</li>
+    <li><strong>IP addresses:</strong> kept in the server's memory only for a short time (rate limits). Error logs
+      that may contain one are deleted automatically over time, as described above.</li>
+    <li><strong>Proof of deletion:</strong> when you delete your data, we keep the time and a short one-way code made
+      from your player ID and IP address (not the ID or address itself), as proof that the deletion happened.</li>
+  </ul>
+
+  <h2>How to delete your data</h2>
+  <p><strong>In the app:</strong> Settings &gt; Delete my data (you confirm twice). It deletes your game data on your
+    phone and, when your phone is online, everything about your player ID on our server at once: your profile,
+    stats, Country Wars points and your button presses in matches. Matches you played stay in your opponents'
+    history, but no longer show your player ID. You then start again as a new player with a new player ID.</p>
+  <p>If your phone is offline, the app still deletes the data on your phone and tells you that the server could not
+    be reached. It keeps only your old player ID, and deletes your server data by itself the next time you open
+    the game with internet. You can also write to us with your old Player ID (Settings &gt; About; copy it before
+    you delete) and we will delete the server data.</p>
+  <p><strong>By email:</strong> write to <a href="mailto:doniyor@163.com">doniyor@163.com</a> with your Player ID
+    (Settings &gt; About). We will delete the data and tell you when it is done.</p>
+  <p><strong>Data held by Unity:</strong> Delete my data deletes data only on your phone and on our server. It does
+    not delete the ad data Unity holds (see "Ads by Unity"). To see or delete that data, use Unity's own privacy
+    options, as described in the
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>. Unity says
+    that its ads show a Data Privacy icon, which you can tap during or after an ad to see or delete your data.
+    Unity's ad software in the app also keeps some data of its own on your phone until you delete the app.</p>
+
   <h2>Children's privacy</h2>
-  <p>Because Big H does not collect personal data from anyone, it does not collect personal data from children under
-    13 (or the minimum age in your country). Children see no ads and
-    cannot buy anything in this version, and players under 13 pick their name from a list. If you are a parent and
-    have a question, write to <a href="mailto:doniyor@163.com">us</a>.</p>
+  <p>Big H is for everyone, including children. Laws such as the US Children's Online Privacy Protection Act (COPPA)
+    and the data protection rules of the EU and the UK give children extra protection, so Big H keeps children's data
+    small. We ask for the year of birth on the first screen and keep only the age group. For players under 13:</p>
+  <ul>
+    <li>they cannot type a name: they use a name made by the game, and other players see them only as "Player" and a
+      number;</li>
+    <li>they see only non-personalized ads. We tell Unity that their ads must not be based on their behaviour, and
+      Big H never asks them Apple's tracking question;</li>
+    <li>our server stores the same game data as for every player: the random player ID, the picked name, the flag,
+      the character, the age group "under 13", trophies, match results and button presses, and Country Wars points.
+      We never ask children for a real name, email address, phone number, photos or location.</li>
+  </ul>
+  <p><strong>Parents:</strong> you can delete your child's data in the app and on our server at any time with
+    Settings &gt; Delete my data on your child's device, or by writing to
+    <a href="mailto:doniyor@163.com">doniyor@163.com</a> with the Player ID (Settings &gt; About). You can also ask us
+    what we hold about your child in the app and on our server. If you think your child gave us other personal
+    information, write to us and we will delete it. Delete my data does not delete the data Unity holds: to see or
+    delete that, tap the Data Privacy icon in a Unity ad, or use Unity's own privacy options, as described in the
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</p>
 
   <h2>Your choices and rights</h2>
-  <p>Since we hold no personal data about you, there is nothing for us to show, correct or delete. You stay in
-    control of the data on your device: you can change your name and settings in the game, Settings &gt; Delete my
-    data erases your saved game at once, and deleting the app removes everything it saved.</p>
+  <ul>
+    <li>Change your name (from the game's list) and your flag in the game.</li>
+    <li>Change your ad choices in Settings &gt; Ad preferences, and your tracking answer in your iPhone's
+      Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li>Delete your data in the app and on our server with Settings &gt; Delete my data, or by email. This does not
+      delete the data Unity holds: to see or delete that, tap the Data Privacy icon in a Unity ad, or use Unity's own
+      privacy options, as described in the
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</li>
+    <li>Ask us for a copy of the data our server holds about your player ID, ask us to correct it, or object to how we
+      use it. Write to <a href="mailto:doniyor@163.com">doniyor@163.com</a> with your Player ID. We answer within one
+      month.</li>
+  </ul>
+  <p><strong>If you live in the EU, the EEA or the UK:</strong> we use your game data to give you the online game you
+    asked to play; we use IP addresses for rate limits because we have a legitimate interest in keeping the game safe
+    and working; and personalized ads need your consent. Big H tells Unity that you agree to personalized ads only
+    if you chose "Personalized ads" on the game's "Your privacy" card and also allowed Apple's tracking question (you
+    can change both later, see above). If you are under the age at which you can give this consent yourself in your
+    country, ask a parent or guardian before you choose "Personalized ads". You also have the right to complain to
+    the data protection authority where you live.</p>
+
+  <h2>Security</h2>
+  <p>The app talks to our server only over encrypted connections (HTTPS and secure WebSockets). Remote logins to the
+    server need a security key (password logins are switched off), and the server installs security updates by
+    itself. No system is perfectly safe, but we work to protect your data.</p>
+
+  <h2>Our web pages</h2>
+  <p>This page and our support page are hosted by GitHub Pages. GitHub may record visits (for example IP addresses)
+    under its own privacy statement. These pages use no cookies and no analytics of ours.</p>
 
   <h2>Changes to this policy</h2>
-  <p>We plan to add online play, ads and in-app purchases in a later version. Before any such version is released,
-    we will update this policy to explain exactly what changes, change the effective date at the top, and update the
-    app's privacy details on the App Store.</p>
+  <p>The policy for version 1.0.0 (effective 2026-11-25) said that Big H collected no personal data, because that
+    version played fully offline. Version 1.1.0 changes this:</p>
+  <ul>
+    <li><strong>Online play:</strong> the game profile and match data described above are now sent to our game
+      server.</li>
+    <li><strong>Ads:</strong> Unity Ads shows ads, through Unity LevelPlay, with the game's own "Your privacy" choice
+      and Apple's tracking question.</li>
+    <li><strong>Names:</strong> in the iPhone app every player now uses a name made by the game.</li>
+  </ul>
+  <p>Still the same: no accounts, no analytics of our own, no in-app purchases, and the age question keeps only the
+    age group.</p>
+  <p>This policy also now names the company that makes and runs Big H, DONY GROUP LIMITED (see "Who we are").</p>
+  <p>If we change this policy again, we will update this page before the change reaches the app, change the date at
+    the top, and update the app's privacy details on the App Store.</p>
 
   <h2>Contact</h2>
-  <p>Questions about privacy? Email doniyor@163.com.</p>
+  <p>Questions about privacy? Email <a href="mailto:doniyor@163.com">doniyor@163.com</a>.</p>
 
   <footer>
     <p><a href="index.html">Support</a> <a href="mailto:doniyor@163.com">Contact</a></p>
-    <p>&copy; 2026 Big H</p>
+    <p>Big H &copy; 2026 DONY GROUP LIMITED</p>
   </footer>
 </main>
 </body>
